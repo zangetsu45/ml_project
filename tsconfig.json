@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@marico/domain": ["packages/domain/src/index.ts"],
+      "@marico/data": ["packages/data/src/index.ts"],
+      "@marico/conversation": ["packages/conversation/src/index.ts"],
+      "@marico/llm": ["packages/llm/src/index.ts"],
+      "@marico/voice": ["packages/voice/src/index.ts"]
+    }
+  },
+  "exclude": ["apps/web", "node_modules"]
+}
